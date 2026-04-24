@@ -1,0 +1,14 @@
+.git
+.DS_Store
+**/.DS_Store
+
+# local/ide
+.idea
+.vscode
+
+# build/test output
+**/*.test
+**/*.out
+
+# docker compose artifacts
+**/*postgres-db*
